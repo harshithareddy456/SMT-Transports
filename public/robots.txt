@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smt-transports.vercel.app/sitemap.xml
