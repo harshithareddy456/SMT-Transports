@@ -228,7 +228,7 @@ Please contact me with the details.`;
             <div className="about-image-wrap">
               <img
                 className="proprietor-image"
-                src="/proprietor.jpg"
+                src="/Akash-pic.jpeg"
                 alt="Akash P.S. - Business Representative of SMT Transports"
               />
               <div className="about-image-frame"></div>
@@ -344,7 +344,7 @@ Please contact me with the details.`;
             <div className="fleet-grid">
               <article className="fleet-card">
                 <div className="fleet-image">
-                  <img src="/trucks.jpg" alt="SMT truck fleet" />
+                  <img src="/20-feet.jpeg" alt="20 Feet Truck" />
                   <div className="fleet-tag">VEHICLE OPTION 01</div>
                 </div>
 
@@ -363,14 +363,14 @@ Please contact me with the details.`;
                   </p>
 
                   <a href="#booking" className="text-link">
-                    Enquire About This Vehicle →
+                    Enquire About This Vehicle 
                   </a>
                 </div>
               </article>
 
               <article className="fleet-card">
                 <div className="fleet-image">
-                  <img src="/trucks.jpg" alt="SMT transport vehicles" />
+                  <img src="/22-feet.jpeg" alt="22 Feet Truck" />
                   <div className="fleet-tag">VEHICLE OPTION 02</div>
                 </div>
 
@@ -674,6 +674,10 @@ Please contact me with the details.`;
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} SMT Transports. All Rights Reserved.</span>
             <span>Powered by Trust &amp; Commitment.</span>
+            <div className="gift-credit">
+  <p>Website lovingly gifted by</p>
+  <h4>Harshitha Reddy ❤️</h4>
+</div>
           </div>
         </div>
       </footer>
