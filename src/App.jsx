@@ -2,9 +2,9 @@
 import { useState } from "react";
 import "./App.css";
 
-const PHONE1 = "9449982537";
-const PHONE2 = "7204303724";
-const WHATSAPP = "919449982537";
+const PHONE1 = "7204303724";  
+const PHONE2 = "9449982537";
+const WHATSAPP = "917204303724";
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -675,8 +675,8 @@ Please contact me with the details.`;
             <span>© {new Date().getFullYear()} SMT Transports. All Rights Reserved.</span>
             <span>Powered by Trust &amp; Commitment.</span>
             <div className="gift-credit">
-  <p>Website lovingly gifted by</p>
-  <h4>Harshitha Reddy ❤️</h4>
+  <p>Gifted Website🫶 </p>
+  
 </div>
           </div>
         </div>
